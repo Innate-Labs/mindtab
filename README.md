@@ -44,6 +44,18 @@
 
 **MindTab，让大脑从整理中解放出来，专注于真正重要的事。**
 
+
+
+<br/>
+
+## 🎬 产品截图
+
+<div align="center">
+  <img src="./screenshots/home.png" alt="MindTab 首页" width="100%" />
+  <br/>
+  <sub><b>AI 原生书签管理 · Chrome 扩展</b></sub>
+</div>
+
 <br/>
 
 ## 🪐 立即体验
