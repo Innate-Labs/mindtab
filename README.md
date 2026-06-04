@@ -21,8 +21,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Live-22C55E?style=flat-square&labelColor=0B1220" alt="Status: Live"/>
-  <img src="https://img.shields.io/badge/期数-产品%2005%20期-10B981?style=flat-square&labelColor=0B1220" alt="期数"/>
-  <img src="https://img.shields.io/badge/分类-Chrome%20%E6%8F%92%E4%BB%B6%E7%B1%BB-10B981?style=flat-square&labelColor=0B1220" alt="分类"/>
   <img src="https://img.shields.io/badge/AI%20Native-Yes-8B5CF6?style=flat-square&labelColor=0B1220" alt="AI Native"/>
 </p>
 
@@ -79,7 +77,6 @@
 > **Building AI-native products & agents for the next generation of founders.**
 
 [Innate Labs](https://github.com/Innate-Labs) 致力于打造下一代 AI 原生产品与智能体（Agents）。
-**MindTab** 是我们 **05 期** 学员作品中 **Chrome 插件类** 方向的优秀代表。
 
 - 🌐 GitHub：<https://github.com/Innate-Labs>
 - 🪐 产品官网：<https://mindtab.cn/>
