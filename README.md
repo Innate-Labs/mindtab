@@ -49,7 +49,7 @@
 ## 🎬 产品截图
 
 <div align="center">
-  <img src="./screenshots/home.png" alt="MindTab 首页" width="100%" />
+  <img src="./screenshots/home.jpg" alt="MindTab 首页" width="100%" />
   <br/>
   <sub><b>AI 原生书签管理 · Chrome 扩展</b></sub>
 </div>
